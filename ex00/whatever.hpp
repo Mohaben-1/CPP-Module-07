@@ -6,7 +6,7 @@
 /*   By: mohaben- <mohaben-@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/13 17:33:34 by mohaben-          #+#    #+#             */
-/*   Updated: 2025/09/13 17:50:27 by mohaben-         ###   ########.fr       */
+/*   Updated: 2025/09/15 12:12:01 by mohaben-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ void	swap(T& val1, T& val2)
 
 
 template<typename T>
-T&	min(T& val1, T& val2)
+const T&	min(T& val1, T& val2)
 {
 	if (val1 < val2)
 		return (val1);
@@ -34,7 +34,7 @@ T&	min(T& val1, T& val2)
 }
 
 template<typename T>
-T&	max(T& val1, T& val2)
+const T&	max(T& val1, T& val2)
 {
 	if (val1 > val2)
 		return (val1);
